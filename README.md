@@ -1,5 +1,7 @@
 # Ku-Mellin-PATP — Reproducibility Repository
 
+[![Lean](https://github.com/SZabolotnii/Ku-Mellin-PATP-code-supplement/actions/workflows/lean.yml/badge.svg)](https://github.com/SZabolotnii/Ku-Mellin-PATP-code-supplement/actions/workflows/lean.yml)
+
 Verification and reproducibility code for the paper:
 
 > **Closed-form moment propagation through fractional-power response surfaces
